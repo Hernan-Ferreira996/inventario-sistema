@@ -51,7 +51,7 @@ Credenciales por defecto: `admin@inventario.com` / `password`
 
 ## Módulos
 
-### 🏢 Administración
+###  Administración
 | Módulo | Descripción |
 |--------|-------------|
 | Empresas | Multi-empresa con aislamiento total de datos |
@@ -60,7 +60,7 @@ Credenciales por defecto: `admin@inventario.com` / `password`
 | Grupos y Permisos | Matriz de permisos dinámica por módulo (estilo ScriptCase) |
 | Auditoría | Registro de quién hizo qué y cuándo (Spatie Activity Log) |
 
-### 🛒 Ciclo de Ventas
+###  Ciclo de Ventas
 | Módulo | Descripción |
 |--------|-------------|
 | Presupuestos | Generación de presupuestos con conversión a pedido |
@@ -71,14 +71,14 @@ Credenciales por defecto: `admin@inventario.com` / `password`
 | Pagos | Registro de pagos con conciliación automática |
 | Envíos / Despachos | Seguimiento de entregas |
 
-### 📦 Ciclo de Compras
+###  Ciclo de Compras
 | Módulo | Descripción |
 |--------|-------------|
 | Proveedores | Gestión de proveedores con historial de compras |
 | Pedidos de Compra | Órdenes de compra con seguimiento |
 | Recepción de Mercadería | Ingreso de stock con validación de cantidades |
 
-### 📊 Inventario y Reportes
+###  Inventario y Reportes
 | Módulo | Descripción |
 |--------|-------------|
 | Productos | Catálogo con categorías, unidades e impuestos |
